@@ -1,5 +1,5 @@
 /**
- * config.js — Ajustes del sistema. Es el ÚNICO archivo que debes editar para conectar el frontend.
+ * config.js — Ajustes del sistema. Es el ÚNICO archivo que debes editar para conectar el frontend. 
  */
 export const CONFIG = {
   // Pega aquí la URL del Web App de Apps Script (la que termina en /exec)
