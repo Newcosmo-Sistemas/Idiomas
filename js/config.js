@@ -3,7 +3,7 @@
  */
 export const CONFIG = {
   // Pega aquí la URL del Web App de Apps Script (la que termina en /exec)
-  API_URL: 'PEGA_AQUI_LA_URL_DEL_WEB_APP',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxjL3nf4TPKlLLudCJb0-dYA3v1foM8BXucQxH3w-KDczn6SjFfYgXo-KVunyTtUiSL/exec',
 
   ACADEMIA_NOMBRE: 'Mi Academia de Idiomas',
   MONEDA: 'S/',
