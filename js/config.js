@@ -1,0 +1,23 @@
+/**
+ * config.js — Ajustes del sistema. Es el ÚNICO archivo que debes editar para conectar el frontend.
+ */
+export const CONFIG = {
+  // Pega aquí la URL del Web App de Apps Script (la que termina en /exec)
+  API_URL: 'PEGA_AQUI_LA_URL_DEL_WEB_APP',
+
+  ACADEMIA_NOMBRE: 'Mi Academia de Idiomas',
+  MONEDA: 'S/',
+  TIMEOUT_MS: 30000,
+  SESION_KEY: 'academia.sesion',
+
+  // Página de inicio de cada rol (relativa a la raíz del sitio)
+  RUTAS: {
+    LOGIN: 'index.html',
+    ADMIN: 'admin/dashboard.html',
+    PROFESOR: 'profesor/mis-grupos.html',
+    ALUMNO: 'alumno/inicio.html'
+  },
+
+  // Las páginas dentro de /admin, /profesor o /alumno necesitan subir un nivel
+  ROOT: /\/(admin|profesor|alumno)\//.test(location.pathname) ? '../' : ''
+};
